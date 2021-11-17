@@ -44,7 +44,7 @@ defmodule Meme.Mixfile do
   # Type "mix help deps" for more examples and options
   defp deps do
     [
-      {:cachex, "~> 3.2"},
+      {:cachex, github: "coingaming/cachex"},
       {:ex_doc, "~> 0.19", only: :dev, runtime: false}
     ]
   end
